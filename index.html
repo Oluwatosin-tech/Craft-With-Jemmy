@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Handmade knitted products...">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <section id="header">
+        <nav>
+            <div class="header">
+                <ul>
+                    <li>
+                        <a href="#home" data-after="Home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#products" data-after="Products">Products</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-after="Contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </section>
+
+    <section id="hero">
+        <div class="hero container">
+            <div>
+                <h1>Craft With Jemmy</h1>
+                <a href="#products" class="cta">Explore Our Creations</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="products">
+            <header>
+                <h2>Our Products</h2>
+                <p>Discover our collection of handcrafted knitted items, 
+                each made with premium materials and meticulous attention to detail</p>
+            </header>
+
+            <div  class="products-grid">
+                <div class="product-card">
+                    <img src="image/socks.jpg" alt="Socks">
+                    <h3>Socks and gloves</h3>
+                    <p>handcrafted warmth for everyday comfort.</p>
+                </div>
+                <div class="product-card">
+                    <img src="image/sweats.jpg" alt="Sweater">
+                    <h3>Sweater</h3>
+                    <p>Custom-made sweaters and cardigans in various styles and colors.</p>
+                </div>
+                <div class="product-card">
+                    <img src="image/mat.jpg" alt="table mat">
+                    <h3>Table mat</h3>
+                    <p>Beautiful scarves, hats, and accessories to complete your wardrobe.</p>
+                </div>
+              </div>
+
+              <p>Interested in our products? <a href="#contact">Send a message</a> or <a href="#products">visit our store.</a></p>
+        </div>
+    </section>
+
+
+
+
+    <section id="contact" class="dark">
+        <div class="container-small">
+            <header>
+                <p class="section-intro">contact Us</p>
+                <h3>Let's get in touch</h3>
+            </header>
+
+            <form action="" method="post" id="contact-form">
+            <div class="form-group">
+                <label for="Name">Name</label>
+                <input type="text" name="first-name" id="firsName" placeholder="First name" required>
+                <input type="text" name="last-name" id="last-name" placeholder="Surname" required>
+            </div>
+            <div>
+                <label for="contact-email">Email Address</label>
+                <input type="email" name="contact-email" id="contact-email" placeholder="johnsmith@yahoo.com" required>
+            </div>
+            <!-- <div>
+                <label for="contact-form">Address:</label>
+                <input type="text" name="contact-address-1" id="contact-address-1" required>
+                <input type="text" name="contact-address-2" id="contact-address-2">
+            </div> -->
+            <div>
+                <label for="order-state">State</label>
+                <select name="order-state" id="order-state">
+                <option value="Abuja">Abuja</option>
+                <option value="Lagos">Lagos</option>
+                <option value="Kwara">Kwara</option>
+                <option value="Oyo">Oyo</option>
+                <option value="Osun">Osun</option>
+                <option value="Abia">Abia</option>
+                <option value="Delta">Delta</option>
+                <option value="Enugu">Enugu</option>
+                <option value="Kano">Kano</option>
+                <option value="Sokoto">Sokoto</option>
+                </select>
+            </div>
+            <div>
+                <label for="contact-message">Message</label>
+                <textarea name="contact-message" id="contact-message" cols="30" rows="6" required></textarea>
+            </div>
+            <div>
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn">Reset</button>
+            <p class="muted">
+                <em>All fields are required. We'll get back to you as soon as possible</em>
+            </p>
+            </div>
+            </form>
+        </div>
+    </section>
+
+       
+    <hr>
+    <address>
+        237,Old Ojo Road, Agboju, Amuwo-Odofin <br>
+        Lagos, Nigeria <br>
+        102102 <br>
+        Phone: <a href="tel:+2347083281052">234-708-328-1052</a>
+    </address>
+    <hr>
+    <footer>
+        <p>&copy; Copyright 2025 Craft With Jemmy. All rights reserved.</p>
+        <p>
+            <a href="#">Back to Top</a>
+        </p>
+    </footer>
+</body>
+</html>
+
+
+
+
+
